@@ -1,0 +1,16 @@
+h1 {text-align: center;
+}
+ul {font-size: 200%;
+}
+h2 {color: brown;
+    font-size: 250%;
+}
+body {background-color: coral;
+}
+h4 {font-size: 150%;
+    text-align: center;
+    }
+h4 {border-color: brown;
+    border-style: dashed;
+    border-width: 6px;
+}
